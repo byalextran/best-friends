@@ -1,0 +1,52 @@
+a:hover {
+	color: #FF0000;
+	}
+
+body {
+	background-color: #82B4D2;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 10pt;
+	margin: 0px;
+	}
+
+.logo {
+	margin: 10px;
+	padding: 0px;
+	width: 400px;
+	height: 70px;
+	border: 1px solid black;
+	}
+			
+.frame {
+	background-color: #F1F4E6;
+	text-align: left;
+	margin: 0px;
+	padding-left: 15px;
+	padding-right: 15px;
+	padding-top: 0px;
+	padding-bottom: 15px;
+	width: 730px;
+	border: 1px solid black;
+	}
+
+.center {
+	float: left;
+	background-color: #F1F4D2;	
+	margin-top: 15px;
+	margin-bottom: 15px;
+	margin-left: 0px;
+	margin-right: 0px;
+	padding: 10px;
+	width: 710px;
+	border: 1px solid black;
+	}
+
+.right {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12pt;
+	padding: 5px;
+	text-align: left;
+	float: right;
+	width: 275px;
+	border: 1px solid red;
+	}
